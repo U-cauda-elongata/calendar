@@ -11,29 +11,6 @@
  </author>
  <published>2026-11-18T06:30:45+00:00</published>
  <entry>
-  <id>yt:video:53mmdhIJIJk</id>
-  <yt:videoId>53mmdhIJIJk</yt:videoId>
-  <yt:channelId>UCD-xnMdwk1KguIEu9B22JXQ</yt:channelId>
-  <title>ジャングルキャット(EX) / Jungle Cat のライブ配信</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=53mmdhIJIJk"/>
-  <author>
-   <name>ジャングルキャット(EX) / Jungle Cat</name>
-   <uri>https://www.youtube.com/channel/UCD-xnMdwk1KguIEu9B22JXQ</uri>
-  </author>
-  <published>2026-11-29T04:19:20+00:00</published>
-  <updated>2026-11-29T04:19:22+00:00</updated>
-  <media:group>
-   <media:title>ジャングルキャット(EX) / Jungle Cat のライブ配信</media:title>
-   <media:content url="https://www.youtube.com/v/53mmdhIJIJk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i2.ytimg.com/vi/53mmdhIJIJk/hqdefault.jpg" width="480" height="360"/>
-   <media:description></media:description>
-   <media:community>
-    <media:starRating count="0" average="0.00" min="1" max="5"/>
-    <media:statistics views="0"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
   <id>yt:video:cGMAlVS0BD4</id>
   <yt:videoId>cGMAlVS0BD4</yt:videoId>
   <yt:channelId>UCD-xnMdwk1KguIEu9B22JXQ</yt:channelId>
@@ -79,7 +56,30 @@ https://youtube.com/live/SoYDJS9iuuc
 
 #けもV #けもVニューウェーブ #初配信 #新人VTuber</media:description>
    <media:community>
-    <media:starRating count="164" average="5.00" min="1" max="5"/>
+    <media:starRating count="474" average="5.00" min="1" max="5"/>
+    <media:statistics views="1074"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:53mmdhIJIJk</id>
+  <yt:videoId>53mmdhIJIJk</yt:videoId>
+  <yt:channelId>UCD-xnMdwk1KguIEu9B22JXQ</yt:channelId>
+  <title>ジャングルキャット(EX) / Jungle Cat のライブ配信</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=53mmdhIJIJk"/>
+  <author>
+   <name>ジャングルキャット(EX) / Jungle Cat</name>
+   <uri>https://www.youtube.com/channel/UCD-xnMdwk1KguIEu9B22JXQ</uri>
+  </author>
+  <published>2026-11-29T04:19:20+00:00</published>
+  <updated>2026-11-29T04:19:22+00:00</updated>
+  <media:group>
+   <media:title>ジャングルキャット(EX) / Jungle Cat のライブ配信</media:title>
+   <media:content url="https://www.youtube.com/v/53mmdhIJIJk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/53mmdhIJIJk/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
     <media:statistics views="0"/>
    </media:community>
   </media:group>
