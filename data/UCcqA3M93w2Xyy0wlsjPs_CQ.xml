@@ -11,6 +11,29 @@
  </author>
  <published>2026-11-17T03:46:20+00:00</published>
  <entry>
+  <id>yt:video:UlHg0PrS0Ak</id>
+  <yt:videoId>UlHg0PrS0Ak</yt:videoId>
+  <yt:channelId>UCcqA3M93w2Xyy0wlsjPs_CQ</yt:channelId>
+  <title>シマリス(EX) / Siberian Chipmunk のライブ配信</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=UlHg0PrS0Ak"/>
+  <author>
+   <name>シマリス(EX) / Siberian Chipmunk</name>
+   <uri>https://www.youtube.com/channel/UCcqA3M93w2Xyy0wlsjPs_CQ</uri>
+  </author>
+  <published>2026-12-02T17:17:59+00:00</published>
+  <updated>2026-12-02T17:18:01+00:00</updated>
+  <media:group>
+   <media:title>シマリス(EX) / Siberian Chipmunk のライブ配信</media:title>
+   <media:content url="https://www.youtube.com/v/UlHg0PrS0Ak?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/UlHg0PrS0Ak/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="0"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:12y_XlTTaUY</id>
   <yt:videoId>12y_XlTTaUY</yt:videoId>
   <yt:channelId>UCcqA3M93w2Xyy0wlsjPs_CQ</yt:channelId>
@@ -51,8 +74,8 @@ https://x.com/srisu_kemov
 
 #けもV #けもVニューウェーブ #シマリス #VTuber #初配信 #切り抜き</media:description>
    <media:community>
-    <media:starRating count="212" average="5.00" min="1" max="5"/>
-    <media:statistics views="1462"/>
+    <media:starRating count="232" average="5.00" min="1" max="5"/>
+    <media:statistics views="1812"/>
    </media:community>
   </media:group>
  </entry>
@@ -67,7 +90,7 @@ https://x.com/srisu_kemov
    <uri>https://www.youtube.com/channel/UCcqA3M93w2Xyy0wlsjPs_CQ</uri>
   </author>
   <published>2026-12-01T12:47:23+00:00</published>
-  <updated>2026-12-01T13:45:02+00:00</updated>
+  <updated>2026-12-02T16:25:03+00:00</updated>
   <media:group>
    <media:title>【雑談】夜のまったり雑談！【シマリス(EX)/けもV】</media:title>
    <media:content url="https://www.youtube.com/v/XK7u6s2UmxI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -136,8 +159,8 @@ https://x.com/srisu_kemov
 #シマリスEX
 #新人VTuber</media:description>
    <media:community>
-    <media:starRating count="394" average="5.00" min="1" max="5"/>
-    <media:statistics views="3857"/>
+    <media:starRating count="397" average="5.00" min="1" max="5"/>
+    <media:statistics views="3777"/>
    </media:community>
   </media:group>
  </entry>
@@ -220,7 +243,7 @@ https://x.com/srisu_kemov
 #新人VTuber</media:description>
    <media:community>
     <media:starRating count="315" average="5.00" min="1" max="5"/>
-    <media:statistics views="3930"/>
+    <media:statistics views="3968"/>
    </media:community>
   </media:group>
  </entry>
@@ -303,7 +326,7 @@ https://x.com/srisu_kemov
 #新人VTuber</media:description>
    <media:community>
     <media:starRating count="421" average="5.00" min="1" max="5"/>
-    <media:statistics views="3765"/>
+    <media:statistics views="3782"/>
    </media:community>
   </media:group>
  </entry>
@@ -368,8 +391,8 @@ https://youtube.com/live/cGMAlVS0BD4
 
 #けもV #けもVニューウェーブ #初配信 #新人VTuber</media:description>
    <media:community>
-    <media:starRating count="1212" average="5.00" min="1" max="5"/>
-    <media:statistics views="12051"/>
+    <media:starRating count="1215" average="5.00" min="1" max="5"/>
+    <media:statistics views="12125"/>
    </media:community>
   </media:group>
  </entry>
