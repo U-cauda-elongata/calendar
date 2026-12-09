@@ -21,7 +21,7 @@
    <uri>https://www.youtube.com/channel/UCcqA3M93w2Xyy0wlsjPs_CQ</uri>
   </author>
   <published>2026-12-09T14:17:01+00:00</published>
-  <updated>2026-12-09T14:33:24+00:00</updated>
+  <updated>2026-12-09T14:30:18+00:00</updated>
   <media:group>
    <media:title>【雑談】スナックシマリス開店！ちょっと寄っていかない？【シマリスEX／けもV】</media:title>
    <media:content url="https://www.youtube.com/v/iz1aly_tmyY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -98,7 +98,7 @@ https://x.com/srisu_kemov
 #シマリスEX
 #新人VTuber</media:description>
    <media:community>
-    <media:starRating count="237" average="5.00" min="1" max="5"/>
+    <media:starRating count="235" average="5.00" min="1" max="5"/>
     <media:statistics views="720"/>
    </media:community>
   </media:group>
@@ -128,7 +128,7 @@ https://www.youtube.com/live/ELF7MvQQ-jY
 #けものフレンズ #けもV #けもVニューウェーブ
 #シマリスEX</media:description>
    <media:community>
-    <media:starRating count="162" average="5.00" min="1" max="5"/>
+    <media:starRating count="161" average="5.00" min="1" max="5"/>
     <media:statistics views="1692"/>
    </media:community>
   </media:group>
@@ -218,7 +218,7 @@ https://www.youtube.com/live/XK7u6s2UmxI
 #新人VTuber #VTuber切り抜き</media:description>
    <media:community>
     <media:starRating count="150" average="5.00" min="1" max="5"/>
-    <media:statistics views="1175"/>
+    <media:statistics views="1146"/>
    </media:community>
   </media:group>
  </entry>
@@ -459,7 +459,7 @@ https://x.com/srisu_kemov
 #けもV #けもVニューウェーブ #シマリス #VTuber #初配信 #切り抜き</media:description>
    <media:community>
     <media:starRating count="285" average="5.00" min="1" max="5"/>
-    <media:statistics views="2561"/>
+    <media:statistics views="2563"/>
    </media:community>
   </media:group>
  </entry>
