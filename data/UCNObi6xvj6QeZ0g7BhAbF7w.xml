@@ -11,30 +11,6 @@
  </author>
  <published>2022-07-13T05:20:38+00:00</published>
  <entry>
-  <id>yt:video:8PN3k050v6I</id>
-  <yt:videoId>8PN3k050v6I</yt:videoId>
-  <yt:channelId>UCNObi6xvj6QeZ0g7BhAbF7w</yt:channelId>
-  <title>爆裂！雨フレンズによる、ガチ謝罪会見 #じぇねったいむっ #けもv #切り抜き #vtuber</title>
-  <link rel="alternate" href="https://www.youtube.com/shorts/8PN3k050v6I"/>
-  <author>
-   <name>ジェネット / Large-spotted Genet</name>
-   <uri>https://www.youtube.com/channel/UCNObi6xvj6QeZ0g7BhAbF7w</uri>
-  </author>
-  <published>2026-12-09T08:30:27+00:00</published>
-  <updated>2026-12-09T08:40:16+00:00</updated>
-  <media:group>
-   <media:title>爆裂！雨フレンズによる、ガチ謝罪会見 #じぇねったいむっ #けもv #切り抜き #vtuber</media:title>
-   <media:content url="https://www.youtube.com/v/8PN3k050v6I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i1.ytimg.com/vi/8PN3k050v6I/hqdefault.jpg" width="480" height="360"/>
-   <media:description>あまりにもだいじなイベントでアメをよびがちなので
-ほんきでしゃざいしました🐱</media:description>
-   <media:community>
-    <media:starRating count="15" average="5.00" min="1" max="5"/>
-    <media:statistics views="41"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
   <id>yt:video:7gzqmSe-5wE</id>
   <yt:videoId>7gzqmSe-5wE</yt:videoId>
   <yt:channelId>UCNObi6xvj6QeZ0g7BhAbF7w</yt:channelId>
@@ -45,7 +21,7 @@
    <uri>https://www.youtube.com/channel/UCNObi6xvj6QeZ0g7BhAbF7w</uri>
   </author>
   <published>2026-12-09T08:06:02+00:00</published>
-  <updated>2026-12-09T08:06:08+00:00</updated>
+  <updated>2026-12-09T09:02:10+00:00</updated>
   <media:group>
    <media:title>【龍が如く極３】はいさい！沖縄へ旅立ちます第11夜【#けもV  #じぇねったいむっ 】</media:title>
    <media:content url="https://www.youtube.com/v/7gzqmSe-5wE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -100,8 +76,32 @@ https://store.steampowered.com/app/3937550/_3__3_Dark_Ties/?l=japanese
 マナーを守って一緒に楽しい配信にしていきましょう！
 ご理解とご協力をお願いします！</media:description>
    <media:community>
-    <media:starRating count="9" average="5.00" min="1" max="5"/>
-    <media:statistics views="0"/>
+    <media:starRating count="20" average="5.00" min="1" max="5"/>
+    <media:statistics views="22"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:8PN3k050v6I</id>
+  <yt:videoId>8PN3k050v6I</yt:videoId>
+  <yt:channelId>UCNObi6xvj6QeZ0g7BhAbF7w</yt:channelId>
+  <title>爆裂！雨フレンズによる、ガチ謝罪会見 #じぇねったいむっ #けもv #切り抜き #vtuber</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/8PN3k050v6I"/>
+  <author>
+   <name>ジェネット / Large-spotted Genet</name>
+   <uri>https://www.youtube.com/channel/UCNObi6xvj6QeZ0g7BhAbF7w</uri>
+  </author>
+  <published>2026-12-09T08:30:27+00:00</published>
+  <updated>2026-12-09T08:40:16+00:00</updated>
+  <media:group>
+   <media:title>爆裂！雨フレンズによる、ガチ謝罪会見 #じぇねったいむっ #けもv #切り抜き #vtuber</media:title>
+   <media:content url="https://www.youtube.com/v/8PN3k050v6I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/8PN3k050v6I/hqdefault.jpg" width="480" height="360"/>
+   <media:description>あまりにもだいじなイベントでアメをよびがちなので
+ほんきでしゃざいしました🐱</media:description>
+   <media:community>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="49"/>
    </media:community>
   </media:group>
  </entry>
@@ -216,7 +216,7 @@ https://store.steampowered.com/app/3937550/_3__3_Dark_Ties/?l=japanese
 ご了承ください。</media:description>
    <media:community>
     <media:starRating count="145" average="5.00" min="1" max="5"/>
-    <media:statistics views="1932"/>
+    <media:statistics views="1933"/>
    </media:community>
   </media:group>
  </entry>
@@ -473,7 +473,7 @@ https://store.steampowered.com/app/3937550/_3__3_Dark_Ties/?l=japanese
 ご理解とご協力をお願いします！</media:description>
    <media:community>
     <media:starRating count="308" average="5.00" min="1" max="5"/>
-    <media:statistics views="2307"/>
+    <media:statistics views="2309"/>
    </media:community>
   </media:group>
  </entry>
