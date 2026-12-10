@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/eoczo6aLV3I/hqdefault.jpg" width="480" height="360"/>
    <media:description>あかはなのトナカイさん🐱</media:description>
    <media:community>
-    <media:starRating count="39" average="5.00" min="1" max="5"/>
-    <media:statistics views="149"/>
+    <media:starRating count="38" average="5.00" min="1" max="5"/>
+    <media:statistics views="141"/>
    </media:community>
   </media:group>
  </entry>
@@ -187,7 +187,7 @@ https://store.steampowered.com/app/3937550/_3__3_Dark_Ties/?l=japanese
 ご理解とご協力をお願いします！</media:description>
    <media:community>
     <media:starRating count="231" average="5.00" min="1" max="5"/>
-    <media:statistics views="1407"/>
+    <media:statistics views="1406"/>
    </media:community>
   </media:group>
  </entry>
@@ -433,7 +433,7 @@ https://store.steampowered.com/app/3937550/_3__3_Dark_Ties/?l=japanese
 ご理解とご協力をお願いします！</media:description>
    <media:community>
     <media:starRating count="154" average="5.00" min="1" max="5"/>
-    <media:statistics views="1235"/>
+    <media:statistics views="1234"/>
    </media:community>
   </media:group>
  </entry>
