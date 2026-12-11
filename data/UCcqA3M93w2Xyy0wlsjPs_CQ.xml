@@ -21,7 +21,7 @@
    <uri>https://www.youtube.com/channel/UCcqA3M93w2Xyy0wlsjPs_CQ</uri>
   </author>
   <published>2026-12-11T00:48:23+00:00</published>
-  <updated>2026-12-11T01:19:12+00:00</updated>
+  <updated>2026-12-11T01:47:02+00:00</updated>
   <media:group>
    <media:title>【VALORANT】みんなにおはよう！朝活VALORANT！【シマリス(EX)/けもV】</media:title>
    <media:content url="https://www.youtube.com/v/GU0Y5TNvvSA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -88,8 +88,8 @@ https://x.com/srisu_kemov
 #シマリスEX
 #新人VTuber</media:description>
    <media:community>
-    <media:starRating count="129" average="5.00" min="1" max="5"/>
-    <media:statistics views="688"/>
+    <media:starRating count="130" average="5.00" min="1" max="5"/>
+    <media:statistics views="734"/>
    </media:community>
   </media:group>
  </entry>
@@ -384,7 +384,7 @@ https://www.youtube.com/live/XK7u6s2UmxI
 #新人VTuber #VTuber切り抜き</media:description>
    <media:community>
     <media:starRating count="160" average="5.00" min="1" max="5"/>
-    <media:statistics views="1309"/>
+    <media:statistics views="1308"/>
    </media:community>
   </media:group>
  </entry>
@@ -471,7 +471,7 @@ https://x.com/srisu_kemov
 #新人VTuber</media:description>
    <media:community>
     <media:starRating count="269" average="5.00" min="1" max="5"/>
-    <media:statistics views="2389"/>
+    <media:statistics views="2390"/>
    </media:community>
   </media:group>
  </entry>
@@ -710,7 +710,7 @@ https://x.com/srisu_kemov
 #新人VTuber</media:description>
    <media:community>
     <media:starRating count="419" average="5.00" min="1" max="5"/>
-    <media:statistics views="4224"/>
+    <media:statistics views="4226"/>
    </media:community>
   </media:group>
  </entry>
