@@ -87,8 +87,8 @@ https://kemono-friends.jp/
 
 #どうぶつ日記　#けものフレンズ</media:description>
    <media:community>
-    <media:starRating count="100" average="5.00" min="1" max="5"/>
-    <media:statistics views="311"/>
+    <media:starRating count="103" average="5.00" min="1" max="5"/>
+    <media:statistics views="314"/>
    </media:community>
   </media:group>
  </entry>
@@ -871,7 +871,7 @@ https://kemono-friends-3.jp/dmg/
 ----------------------------------------</media:description>
    <media:community>
     <media:starRating count="373" average="5.00" min="1" max="5"/>
-    <media:statistics views="8603"/>
+    <media:statistics views="8604"/>
    </media:community>
   </media:group>
  </entry>
