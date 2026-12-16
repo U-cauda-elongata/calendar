@@ -21,7 +21,7 @@
    <uri>https://www.youtube.com/channel/UCEOugXOAfa-HRmRjKbH8z3Q</uri>
   </author>
   <published>2026-12-16T02:38:21+00:00</published>
-  <updated>2026-12-16T10:58:55+00:00</updated>
+  <updated>2026-12-16T12:14:55+00:00</updated>
   <media:group>
    <media:title>「ちく☆たむのどうぶつ日記 生配信！！」#58</media:title>
    <media:content url="https://www.youtube.com/v/RBRtCvXe_gY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -87,8 +87,8 @@ https://kemono-friends.jp/
 
 #どうぶつ日記　#けものフレンズ</media:description>
    <media:community>
-    <media:starRating count="72" average="5.00" min="1" max="5"/>
-    <media:statistics views="247"/>
+    <media:starRating count="99" average="5.00" min="1" max="5"/>
+    <media:statistics views="309"/>
    </media:community>
   </media:group>
  </entry>
@@ -271,7 +271,7 @@ https://kemono-friends-3.jp/dmg/
 ----------------------------------------</media:description>
    <media:community>
     <media:starRating count="340" average="5.00" min="1" max="5"/>
-    <media:statistics views="5431"/>
+    <media:statistics views="5442"/>
    </media:community>
   </media:group>
  </entry>
