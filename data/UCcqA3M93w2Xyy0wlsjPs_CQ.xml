@@ -21,7 +21,7 @@
    <uri>https://www.youtube.com/channel/UCcqA3M93w2Xyy0wlsjPs_CQ</uri>
   </author>
   <published>2026-12-19T15:05:19+00:00</published>
-  <updated>2026-12-20T10:37:31+00:00</updated>
+  <updated>2026-12-22T12:10:00+00:00</updated>
   <media:group>
    <media:title>【みんなで空気読み。】りっちゅだって空気くらい読めますけど！？【シマリス(EX)/けもV】</media:title>
    <media:content url="https://www.youtube.com/v/6fhAGb0c2C0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -92,8 +92,8 @@ https://x.com/srisu_kemov
 #シマリスEX
 #新人VTuber</media:description>
    <media:community>
-    <media:starRating count="141" average="5.00" min="1" max="5"/>
-    <media:statistics views="337"/>
+    <media:starRating count="154" average="5.00" min="1" max="5"/>
+    <media:statistics views="343"/>
    </media:community>
   </media:group>
  </entry>
@@ -269,7 +269,7 @@ https://x.com/srisu_kemov
 #新人VTuber</media:description>
    <media:community>
     <media:starRating count="268" average="5.00" min="1" max="5"/>
-    <media:statistics views="2705"/>
+    <media:statistics views="2706"/>
    </media:community>
   </media:group>
  </entry>
@@ -565,7 +565,7 @@ https://x.com/srisu_kemov
 #新人VTuber</media:description>
    <media:community>
     <media:starRating count="234" average="5.00" min="1" max="5"/>
-    <media:statistics views="1731"/>
+    <media:statistics views="1733"/>
    </media:community>
   </media:group>
  </entry>
