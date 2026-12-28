@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/MAwq-bmYLXE/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="58" average="5.00" min="1" max="5"/>
-    <media:statistics views="298"/>
+    <media:starRating count="61" average="5.00" min="1" max="5"/>
+    <media:statistics views="308"/>
    </media:community>
   </media:group>
  </entry>
@@ -51,8 +51,8 @@
    <media:thumbnail url="https://i4.ytimg.com/vi/SjTutkLMLIE/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="206" average="5.00" min="1" max="5"/>
-    <media:statistics views="1539"/>
+    <media:starRating count="207" average="5.00" min="1" max="5"/>
+    <media:statistics views="1540"/>
    </media:community>
   </media:group>
  </entry>
