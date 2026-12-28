@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/MAwq-bmYLXE/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="61" average="5.00" min="1" max="5"/>
-    <media:statistics views="308"/>
+    <media:starRating count="68" average="5.00" min="1" max="5"/>
+    <media:statistics views="320"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="207" average="5.00" min="1" max="5"/>
-    <media:statistics views="1540"/>
+    <media:statistics views="1542"/>
    </media:community>
   </media:group>
  </entry>
@@ -149,7 +149,7 @@ X：https://x.com/Jcat_KEMOV
    <media:description>#けもV #じゃじゃラボ #けものフレンズ #新人Vtuber</media:description>
    <media:community>
     <media:starRating count="200" average="5.00" min="1" max="5"/>
-    <media:statistics views="1852"/>
+    <media:statistics views="1854"/>
    </media:community>
   </media:group>
  </entry>
