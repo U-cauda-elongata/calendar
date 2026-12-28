@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/MAwq-bmYLXE/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="104" average="5.00" min="1" max="5"/>
-    <media:statistics views="637"/>
+    <media:starRating count="101" average="5.00" min="1" max="5"/>
+    <media:statistics views="629"/>
    </media:community>
   </media:group>
  </entry>
@@ -51,7 +51,7 @@
    <media:thumbnail url="https://i4.ytimg.com/vi/SjTutkLMLIE/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="213" average="5.00" min="1" max="5"/>
+    <media:starRating count="212" average="5.00" min="1" max="5"/>
     <media:statistics views="1583"/>
    </media:community>
   </media:group>
@@ -223,8 +223,8 @@ X：https://x.com/Jinmengyo_KEMOV
 
 #けもV #けもVニューウェーブ  #新人VTuber</media:description>
    <media:community>
-    <media:starRating count="260" average="5.00" min="1" max="5"/>
-    <media:statistics views="2011"/>
+    <media:starRating count="259" average="5.00" min="1" max="5"/>
+    <media:statistics views="2007"/>
    </media:community>
   </media:group>
  </entry>
