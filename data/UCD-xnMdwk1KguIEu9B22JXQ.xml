@@ -28,7 +28,7 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/MAwq-bmYLXE/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="103" average="5.00" min="1" max="5"/>
+    <media:starRating count="104" average="5.00" min="1" max="5"/>
     <media:statistics views="635"/>
    </media:community>
   </media:group>
@@ -223,8 +223,8 @@ X：https://x.com/Jinmengyo_KEMOV
 
 #けもV #けもVニューウェーブ  #新人VTuber</media:description>
    <media:community>
-    <media:starRating count="259" average="5.00" min="1" max="5"/>
-    <media:statistics views="2007"/>
+    <media:starRating count="260" average="5.00" min="1" max="5"/>
+    <media:statistics views="2011"/>
    </media:community>
   </media:group>
  </entry>
