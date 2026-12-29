@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/A3YufmBPTvg/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="11" average="5.00" min="1" max="5"/>
-    <media:statistics views="31"/>
+    <media:starRating count="47" average="5.00" min="1" max="5"/>
+    <media:statistics views="314"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="143" average="5.00" min="1" max="5"/>
-    <media:statistics views="964"/>
+    <media:statistics views="963"/>
    </media:community>
   </media:group>
  </entry>
@@ -109,7 +109,7 @@ X：https://x.com/Jcat_KEMOV
 #けもV #けもVニューウェーブ  #新人VTuber</media:description>
    <media:community>
     <media:starRating count="178" average="5.00" min="1" max="5"/>
-    <media:statistics views="1144"/>
+    <media:statistics views="1143"/>
    </media:community>
   </media:group>
  </entry>
@@ -149,7 +149,7 @@ X：https://x.com/Jcat_KEMOV
 #けもV #けもVニューウェーブ  #新人VTuber</media:description>
    <media:community>
     <media:starRating count="243" average="5.00" min="1" max="5"/>
-    <media:statistics views="1928"/>
+    <media:statistics views="1925"/>
    </media:community>
   </media:group>
  </entry>
@@ -172,7 +172,7 @@ X：https://x.com/Jcat_KEMOV
    <media:description>#けもV #じゃじゃラボ #けものフレンズ #新人Vtuber</media:description>
    <media:community>
     <media:starRating count="211" average="5.00" min="1" max="5"/>
-    <media:statistics views="1891"/>
+    <media:statistics views="1890"/>
    </media:community>
   </media:group>
  </entry>
@@ -247,7 +247,7 @@ X：https://x.com/Jinmengyo_KEMOV
 #けもV #けもVニューウェーブ  #新人VTuber</media:description>
    <media:community>
     <media:starRating count="260" average="5.00" min="1" max="5"/>
-    <media:statistics views="2021"/>
+    <media:statistics views="2022"/>
    </media:community>
   </media:group>
  </entry>
