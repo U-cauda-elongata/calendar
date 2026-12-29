@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/A3YufmBPTvg/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="71" average="5.00" min="1" max="5"/>
-    <media:statistics views="583"/>
+    <media:starRating count="66" average="5.00" min="1" max="5"/>
+    <media:statistics views="559"/>
    </media:community>
   </media:group>
  </entry>
@@ -461,7 +461,7 @@ X：https://x.com/Jcat_KEMOV
 #けもV #けもVニューウェーブ  #新人VTuber</media:description>
    <media:community>
     <media:starRating count="287" average="5.00" min="1" max="5"/>
-    <media:statistics views="2405"/>
+    <media:statistics views="2404"/>
    </media:community>
   </media:group>
  </entry>
