@@ -11,29 +11,6 @@
  </author>
  <published>2026-11-18T06:30:45+00:00</published>
  <entry>
-  <id>yt:video:F4byWpvpmPk</id>
-  <yt:videoId>F4byWpvpmPk</yt:videoId>
-  <yt:channelId>UCD-xnMdwk1KguIEu9B22JXQ</yt:channelId>
-  <title>アイドル衣装も自作する新人vtuber  #けもv #vtuber #じゃじゃラボ #けもvニューウェーブ #新人vtuber</title>
-  <link rel="alternate" href="https://www.youtube.com/shorts/F4byWpvpmPk"/>
-  <author>
-   <name>ジャングルキャット(EX) / Jungle Cat</name>
-   <uri>https://www.youtube.com/channel/UCD-xnMdwk1KguIEu9B22JXQ</uri>
-  </author>
-  <published>2026-12-30T09:00:02+00:00</published>
-  <updated>2026-12-30T09:00:07+00:00</updated>
-  <media:group>
-   <media:title>アイドル衣装も自作する新人vtuber  #けもv #vtuber #じゃじゃラボ #けもvニューウェーブ #新人vtuber</media:title>
-   <media:content url="https://www.youtube.com/v/F4byWpvpmPk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/F4byWpvpmPk/hqdefault.jpg" width="480" height="360"/>
-   <media:description></media:description>
-   <media:community>
-    <media:starRating count="87" average="5.00" min="1" max="5"/>
-    <media:statistics views="700"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
   <id>yt:video:gYTd7BFzrk0</id>
   <yt:videoId>gYTd7BFzrk0</yt:videoId>
   <yt:channelId>UCD-xnMdwk1KguIEu9B22JXQ</yt:channelId>
@@ -62,8 +39,31 @@ X：https://x.com/Jcat_KEMOV
 
 #けもV #けもVニューウェーブ  #新人VTuber</media:description>
    <media:community>
-    <media:starRating count="32" average="5.00" min="1" max="5"/>
-    <media:statistics views="13"/>
+    <media:starRating count="71" average="5.00" min="1" max="5"/>
+    <media:statistics views="132"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:F4byWpvpmPk</id>
+  <yt:videoId>F4byWpvpmPk</yt:videoId>
+  <yt:channelId>UCD-xnMdwk1KguIEu9B22JXQ</yt:channelId>
+  <title>アイドル衣装も自作する新人vtuber  #けもv #vtuber #じゃじゃラボ #けもvニューウェーブ #新人vtuber</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/F4byWpvpmPk"/>
+  <author>
+   <name>ジャングルキャット(EX) / Jungle Cat</name>
+   <uri>https://www.youtube.com/channel/UCD-xnMdwk1KguIEu9B22JXQ</uri>
+  </author>
+  <published>2026-12-30T09:00:02+00:00</published>
+  <updated>2026-12-30T09:00:07+00:00</updated>
+  <media:group>
+   <media:title>アイドル衣装も自作する新人vtuber  #けもv #vtuber #じゃじゃラボ #けもvニューウェーブ #新人vtuber</media:title>
+   <media:content url="https://www.youtube.com/v/F4byWpvpmPk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/F4byWpvpmPk/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="90" average="5.00" min="1" max="5"/>
+    <media:statistics views="714"/>
    </media:community>
   </media:group>
  </entry>
