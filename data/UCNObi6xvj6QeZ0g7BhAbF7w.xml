@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/-cT76YpC-sU/hqdefault.jpg" width="480" height="360"/>
    <media:description>クリスマス３１にちめ</media:description>
    <media:community>
-    <media:starRating count="119" average="5.00" min="1" max="5"/>
-    <media:statistics views="338"/>
+    <media:starRating count="123" average="5.00" min="1" max="5"/>
+    <media:statistics views="349"/>
    </media:community>
   </media:group>
  </entry>
@@ -80,7 +80,7 @@
 悪質な場合はブロック対応などさせていただく場合もございます。
 ご了承ください。</media:description>
    <media:community>
-    <media:starRating count="163" average="5.00" min="1" max="5"/>
+    <media:starRating count="164" average="5.00" min="1" max="5"/>
     <media:statistics views="2011"/>
    </media:community>
   </media:group>
@@ -242,7 +242,7 @@
 ご理解とご協力をお願いします！</media:description>
    <media:community>
     <media:starRating count="246" average="5.00" min="1" max="5"/>
-    <media:statistics views="2181"/>
+    <media:statistics views="2182"/>
    </media:community>
   </media:group>
  </entry>
