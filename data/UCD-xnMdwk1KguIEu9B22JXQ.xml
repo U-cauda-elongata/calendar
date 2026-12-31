@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i4.ytimg.com/vi/ckwWp_o1cI0/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="92" average="5.00" min="1" max="5"/>
-    <media:statistics views="1032"/>
+    <media:starRating count="93" average="5.00" min="1" max="5"/>
+    <media:statistics views="1040"/>
    </media:community>
   </media:group>
  </entry>
@@ -131,7 +131,7 @@ X：https://x.com/Jcat_KEMOV
    <media:thumbnail url="https://i2.ytimg.com/vi/MAwq-bmYLXE/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="170" average="5.00" min="1" max="5"/>
+    <media:starRating count="171" average="5.00" min="1" max="5"/>
     <media:statistics views="1242"/>
    </media:community>
   </media:group>
@@ -154,8 +154,8 @@ X：https://x.com/Jcat_KEMOV
    <media:thumbnail url="https://i4.ytimg.com/vi/SjTutkLMLIE/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="230" average="5.00" min="1" max="5"/>
-    <media:statistics views="1690"/>
+    <media:starRating count="231" average="5.00" min="1" max="5"/>
+    <media:statistics views="1695"/>
    </media:community>
   </media:group>
  </entry>
@@ -395,7 +395,7 @@ X：https://x.com/Jcat_KEMOV
 #けもV #けもVニューウェーブ  #新人VTuber</media:description>
    <media:community>
     <media:starRating count="252" average="5.00" min="1" max="5"/>
-    <media:statistics views="1845"/>
+    <media:statistics views="1842"/>
    </media:community>
   </media:group>
  </entry>
@@ -465,7 +465,7 @@ https://x.com/Jcat_KEMOV
 #けもV #初配信 #Shorts</media:description>
    <media:community>
     <media:starRating count="296" average="5.00" min="1" max="5"/>
-    <media:statistics views="1920"/>
+    <media:statistics views="1921"/>
    </media:community>
   </media:group>
  </entry>
