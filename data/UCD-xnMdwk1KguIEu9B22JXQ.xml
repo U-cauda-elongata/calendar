@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i4.ytimg.com/vi/ckwWp_o1cI0/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="78" average="5.00" min="1" max="5"/>
-    <media:statistics views="688"/>
+    <media:starRating count="77" average="5.00" min="1" max="5"/>
+    <media:statistics views="687"/>
    </media:community>
   </media:group>
  </entry>
@@ -109,7 +109,7 @@ X：https://x.com/Jcat_KEMOV
    <media:description></media:description>
    <media:community>
     <media:starRating count="174" average="5.00" min="1" max="5"/>
-    <media:statistics views="1705"/>
+    <media:statistics views="1704"/>
    </media:community>
   </media:group>
  </entry>
@@ -131,7 +131,7 @@ X：https://x.com/Jcat_KEMOV
    <media:thumbnail url="https://i2.ytimg.com/vi/MAwq-bmYLXE/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="169" average="5.00" min="1" max="5"/>
+    <media:starRating count="167" average="5.00" min="1" max="5"/>
     <media:statistics views="1234"/>
    </media:community>
   </media:group>
