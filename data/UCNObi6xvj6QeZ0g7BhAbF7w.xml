@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/-cT76YpC-sU/hqdefault.jpg" width="480" height="360"/>
    <media:description>クリスマス３１にちめ</media:description>
    <media:community>
-    <media:starRating count="111" average="5.00" min="1" max="5"/>
-    <media:statistics views="275"/>
+    <media:starRating count="113" average="5.00" min="1" max="5"/>
+    <media:statistics views="312"/>
    </media:community>
   </media:group>
  </entry>
@@ -103,8 +103,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/Fnq8vA1xsT4/hqdefault.jpg" width="480" height="360"/>
    <media:description>ねいろのちがい、わかるかな？</media:description>
    <media:community>
-    <media:starRating count="71" average="5.00" min="1" max="5"/>
-    <media:statistics views="346"/>
+    <media:starRating count="72" average="5.00" min="1" max="5"/>
+    <media:statistics views="347"/>
    </media:community>
   </media:group>
  </entry>
@@ -732,7 +732,7 @@ https://store.steampowered.com/app/3937550/_3__3_Dark_Ties/?l=japanese
 ご理解とご協力をお願いします！</media:description>
    <media:community>
     <media:starRating count="313" average="5.00" min="1" max="5"/>
-    <media:statistics views="2399"/>
+    <media:statistics views="2400"/>
    </media:community>
   </media:group>
  </entry>
